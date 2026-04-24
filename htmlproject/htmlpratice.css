@@ -1,0 +1,32 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.dottedline {
+    border: none;
+    border-bottom: 2px dotted black;
+    display: inline;
+}
+.dottedlinegap {
+     display: inline;
+}
+body {
+  background-color: #f5f5f5; /* बाहर का हल्का grey */
+}
+
+.container {
+  width: 60%;
+  margin: 20px auto;   /* center में लाने के लिए */
+  padding: 20px;
+
+  border: 1px solid gray;   /* 🔥 यही main border है */
+  background-color: white;  /* अंदर white */
+}
+table {
+  border-collapse: collapse;   /* 👈 सबसे जरूरी */
+}
+
+th, td {
+  border: 1px solid gray;      /* 👈 हर cell का border */
+  padding: 8px;
+}
